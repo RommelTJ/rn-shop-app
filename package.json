@@ -8,7 +8,7 @@
     "eject": "expo eject"
   },
   "dependencies": {
-    "expo": "^55.0.26",
+    "expo": "^58.1.2",
     "expo-font": "^7.0.0",
     "expo-linear-gradient": "^7.0.1",
     "moment": "^2.31.0",
